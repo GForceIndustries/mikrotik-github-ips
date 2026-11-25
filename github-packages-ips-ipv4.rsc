@@ -1,4 +1,4 @@
-# Generated on Tue Nov 24 16:10:02 2026 UTC
+# Generated on Wed Nov 25 15:55:32 2026 UTC
 /ip firewall address-list
 add list=github-packages-ips-ipv4 address=140.82.121.33/32
 add list=github-packages-ips-ipv4 address=140.82.121.34/32
