@@ -1,4 +1,4 @@
-# Generated on Wed Nov 25 15:55:32 2026 UTC
+# Generated on Thu Nov 26 15:36:50 2026 UTC
 /ipv6 firewall address-list
 add list=github-actions-ips-ipv6 address=2602:fd5e:1::/63
 add list=github-actions-ips-ipv6 address=2602:fd5e:1:2::/64
