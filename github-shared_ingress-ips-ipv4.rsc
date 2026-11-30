@@ -1,4 +1,4 @@
-# Generated on Sun Nov 29 14:28:39 2026 UTC
+# Generated on Mon Nov 30 17:18:11 2026 UTC
 /ip firewall address-list
 add list=github-shared_ingress-ips-ipv4 address=20.207.73.89/32
 add list=github-shared_ingress-ips-ipv4 address=4.187.247.160/28
