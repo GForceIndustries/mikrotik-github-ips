@@ -1,4 +1,4 @@
-# Generated on Thu Dec 10 21:11:56 2026 UTC
+# Generated on Fri Dec 11 22:15:54 2026 UTC
 /ipv6 firewall address-list
 add list=github-hooks-ips-ipv6 address=2a0a:a440::/29
 add list=github-hooks-ips-ipv6 address=2606:50c0::/32
