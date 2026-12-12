@@ -1,4 +1,4 @@
-# Generated on Fri Dec 11 22:15:54 2026 UTC
+# Generated on Sat Dec 12 20:57:53 2026 UTC
 /ip firewall address-list
 add list=github-copilot-ips-ipv4 address=192.30.252.0/22
 add list=github-copilot-ips-ipv4 address=185.199.108.0/22
