@@ -1,4 +1,4 @@
-# Generated on Mon Dec 14 23:09:41 2026 UTC
+# Generated on Wed Dec 16 01:27:26 2026 UTC
 file remove [find name~"^github.*ipv..rsc"]
 /system script
 remove [find name="github-ips-refresher"]
