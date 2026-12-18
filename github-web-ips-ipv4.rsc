@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:11 2026 UTC
+# Generated on Fri Dec 18 11:31:41 2026 UTC
 /ip firewall address-list
 add list=github-web-ips-ipv4 address=192.30.252.0/22
 add list=github-web-ips-ipv4 address=185.199.108.0/22
@@ -96,9 +96,11 @@ add list=github-web-ips-ipv4 address=4.234.47.112/28
 add list=github-web-ips-ipv4 address=20.254.76.112/28
 add list=github-web-ips-ipv4 address=172.182.252.133/32
 add list=github-web-ips-ipv4 address=172.182.252.130/32
+add list=github-web-ips-ipv4 address=4.149.56.144/28
 add list=github-web-ips-ipv4 address=4.236.95.112/28
 add list=github-web-ips-ipv4 address=20.169.109.160/28
 add list=github-web-ips-ipv4 address=20.172.24.160/28
+add list=github-web-ips-ipv4 address=134.33.86.160/28
 add list=github-web-ips-ipv4 address=4.249.131.164/32
 add list=github-web-ips-ipv4 address=172.134.53.0/28
 add list=github-web-ips-ipv4 address=172.131.120.80/28

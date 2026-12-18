@@ -1,4 +1,4 @@
-# Generated on Thu Dec 17 11:51:11 2026 UTC
+# Generated on Fri Dec 18 11:31:41 2026 UTC
 /ipv6 firewall address-list
 add list=github-pages-ips-ipv6 address=2606:50c0:8000::153/128
 add list=github-pages-ips-ipv6 address=2606:50c0:8001::153/128
