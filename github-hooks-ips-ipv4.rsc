@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 11:01:14 2026 UTC
+# Generated on Mon Dec 21 13:25:51 2026 UTC
 /ip firewall address-list
 add list=github-hooks-ips-ipv4 address=9.234.106.48/28
 add list=github-hooks-ips-ipv4 address=9.234.98.160/28
