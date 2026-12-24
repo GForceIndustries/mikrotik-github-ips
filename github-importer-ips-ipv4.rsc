@@ -1,4 +1,4 @@
-# Generated on Wed Dec 23 12:35:27 2026 UTC
+# Generated on Thu Dec 24 12:43:32 2026 UTC
 /ip firewall address-list
 add list=github-importer-ips-ipv4 address=52.23.85.212/32
 add list=github-importer-ips-ipv4 address=52.0.228.224/32
