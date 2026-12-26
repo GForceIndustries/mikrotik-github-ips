@@ -1,0 +1,26 @@
+# Generated on Sat Dec 26 11:51:43 2026 UTC
+/ip firewall address-list
+add list=github-actions_macos-ips-ipv4 address=100.48.26.188/32
+add list=github-actions_macos-ips-ipv4 address=13.105.117.0/24
+add list=github-actions_macos-ips-ipv4 address=13.105.220.0/25
+add list=github-actions_macos-ips-ipv4 address=13.105.220.128/27
+add list=github-actions_macos-ips-ipv4 address=13.105.220.160/28
+add list=github-actions_macos-ips-ipv4 address=13.105.220.176/29
+add list=github-actions_macos-ips-ipv4 address=13.105.220.184/30
+add list=github-actions_macos-ips-ipv4 address=13.105.220.188/31
+add list=github-actions_macos-ips-ipv4 address=13.105.49.0/28
+add list=github-actions_macos-ips-ipv4 address=13.105.49.116/30
+add list=github-actions_macos-ips-ipv4 address=13.105.49.120/30
+add list=github-actions_macos-ips-ipv4 address=13.105.49.124/31
+add list=github-actions_macos-ips-ipv4 address=13.105.49.128/28
+add list=github-actions_macos-ips-ipv4 address=13.105.49.144/29
+add list=github-actions_macos-ips-ipv4 address=13.105.49.16/29
+add list=github-actions_macos-ips-ipv4 address=13.105.49.184/29
+add list=github-actions_macos-ips-ipv4 address=13.105.49.192/26
+add list=github-actions_macos-ips-ipv4 address=3.218.4.48/32
+add list=github-actions_macos-ips-ipv4 address=32.200.197.244/32
+add list=github-actions_macos-ips-ipv4 address=44.198.14.121/32
+add list=github-actions_macos-ips-ipv4 address=50.19.194.180/32
+add list=github-actions_macos-ips-ipv4 address=52.202.230.96/32
+add list=github-actions_macos-ips-ipv4 address=52.7.165.50/32
+add list=github-actions_macos-ips-ipv4 address=52.73.3.220/32
